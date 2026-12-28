@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="143" viewBox="0 0 768 143" role="img" aria-labelledby="title desc">
+  <title id="title">Outcomes for 83 fraudulent test payments</title>
+  <desc id="desc">One block per fraudulent payment. 43 blocked, 18 sent to review, 22 missed.</desc>
+  <rect width="768" height="143" fill="#081932" rx="12"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="bold" fill="#66F5D2">
+    <path fill="currentColor" color="#66F5D2" d="M25 20h5v5h5v5h-5v5h-5v-5h-5v-5h5z"/>
+    <text x="49" y="33" letter-spacing="1">83 FRAUD CASES IN TEST SET</text>
+    <text x="744" y="33" fill="#BED0EC" text-anchor="end">1 BLOCK = 1 CASE</text>
+  </g>
+  <g shape-rendering="crispEdges">
+    <g fill="#52ECCB">
+      <rect x="23" y="55" width="6.5" height="29"/>
+      <rect x="31.5" y="55" width="6.5" height="29"/>
+      <rect x="40" y="55" width="6.5" height="29"/>
+      <rect x="48.5" y="55" width="6.5" height="29"/>
+      <rect x="57" y="55" width="6.5" height="29"/>
+      <rect x="65.5" y="55" width="6.5" height="29"/>
+      <rect x="74" y="55" width="6.5" height="29"/>
+      <rect x="82.5" y="55" width="6.5" height="29"/>
+      <rect x="91" y="55" width="6.5" height="29"/>
+      <rect x="99.5" y="55" width="6.5" height="29"/>
+      <rect x="108" y="55" width="6.5" height="29"/>
+      <rect x="116.5" y="55" width="6.5" height="29"/>
+      <rect x="125" y="55" width="6.5" height="29"/>
+      <rect x="133.5" y="55" width="6.5" height="29"/>
+      <rect x="142" y="55" width="6.5" height="29"/>
+      <rect x="150.5" y="55" width="6.5" height="29"/>
+      <rect x="159" y="55" width="6.5" height="29"/>
+      <rect x="167.5" y="55" width="6.5" height="29"/>
+      <rect x="176" y="55" width="6.5" height="29"/>
+      <rect x="184.5" y="55" width="6.5" height="29"/>
+      <rect x="193" y="55" width="6.5" height="29"/>
+      <rect x="201.5" y="55" width="6.5" height="29"/>
+      <rect x="210" y="55" width="6.5" height="29"/>
+      <rect x="218.5" y="55" width="6.5" height="29"/>
+      <rect x="227" y="55" width="6.5" height="29"/>
+      <rect x="235.5" y="55" width="6.5" height="29"/>
+      <rect x="244" y="55" width="6.5" height="29"/>
+      <rect x="252.5" y="55" width="6.5" height="29"/>
+      <rect x="261" y="55" width="6.5" height="29"/>
+      <rect x="269.5" y="55" width="6.5" height="29"/>
+      <rect x="278" y="55" width="6.5" height="29"/>
+      <rect x="286.5" y="55" width="6.5" height="29"/>
+      <rect x="295" y="55" width="6.5" height="29"/>
+      <rect x="303.5" y="55" width="6.5" height="29"/>
+      <rect x="312" y="55" width="6.5" height="29"/>
+      <rect x="320.5" y="55" width="6.5" height="29"/>
+      <rect x="329" y="55" width="6.5" height="29"/>
+      <rect x="337.5" y="55" width="6.5" height="29"/>
+      <rect x="346" y="55" width="6.5" height="29"/>
+      <rect x="354.5" y="55" width="6.5" height="29"/>
+      <rect x="363" y="55" width="6.5" height="29"/>
+      <rect x="371.5" y="55" width="6.5" height="29"/>
+      <rect x="380" y="55" width="6.5" height="29"/>
+    </g>
+    <g fill="#ACACFF">
+      <rect x="397.5" y="55" width="6.5" height="29"/>
+      <rect x="406" y="55" width="6.5" height="29"/>
+      <rect x="414.5" y="55" width="6.5" height="29"/>
+      <rect x="423" y="55" width="6.5" height="29"/>
+      <rect x="431.5" y="55" width="6.5" height="29"/>
+      <rect x="440" y="55" width="6.5" height="29"/>
+      <rect x="448.5" y="55" width="6.5" height="29"/>
+      <rect x="457" y="55" width="6.5" height="29"/>
+      <rect x="465.5" y="55" width="6.5" height="29"/>
+      <rect x="474" y="55" width="6.5" height="29"/>
+      <rect x="482.5" y="55" width="6.5" height="29"/>
+      <rect x="491" y="55" width="6.5" height="29"/>
+      <rect x="499.5" y="55" width="6.5" height="29"/>
+      <rect x="508" y="55" width="6.5" height="29"/>
+      <rect x="516.5" y="55" width="6.5" height="29"/>
+      <rect x="525" y="55" width="6.5" height="29"/>
+      <rect x="533.5" y="55" width="6.5" height="29"/>
+      <rect x="542" y="55" width="6.5" height="29"/>
+    </g>
+    <g fill="#FFA657">
+      <rect x="559.5" y="55" width="6.5" height="29"/>
+      <rect x="568" y="55" width="6.5" height="29"/>
+      <rect x="576.5" y="55" width="6.5" height="29"/>
+      <rect x="585" y="55" width="6.5" height="29"/>
+      <rect x="593.5" y="55" width="6.5" height="29"/>
+      <rect x="602" y="55" width="6.5" height="29"/>
+      <rect x="610.5" y="55" width="6.5" height="29"/>
+      <rect x="619" y="55" width="6.5" height="29"/>
+      <rect x="627.5" y="55" width="6.5" height="29"/>
+      <rect x="636" y="55" width="6.5" height="29"/>
+      <rect x="644.5" y="55" width="6.5" height="29"/>
+      <rect x="653" y="55" width="6.5" height="29"/>
+      <rect x="661.5" y="55" width="6.5" height="29"/>
+      <rect x="670" y="55" width="6.5" height="29"/>
+      <rect x="678.5" y="55" width="6.5" height="29"/>
+      <rect x="687" y="55" width="6.5" height="29"/>
+      <rect x="695.5" y="55" width="6.5" height="29"/>
+      <rect x="704" y="55" width="6.5" height="29"/>
+      <rect x="712.5" y="55" width="6.5" height="29"/>
+      <rect x="721" y="55" width="6.5" height="29"/>
+      <rect x="729.5" y="55" width="6.5" height="29"/>
+      <rect x="738" y="55" width="6.5" height="29"/>
+    </g>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold">
+    <text x="23" y="119" fill="#52ECCB">43 blocked</text>
+    <text x="397" y="119" fill="#ACACFF">18 for review</text>
+    <text x="559" y="119" fill="#FFA657">22 missed</text>
+  </g>
+</svg>

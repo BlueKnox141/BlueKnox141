@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="190" viewBox="0 0 768 190" role="img" aria-labelledby="title desc">
+  <title id="title">Returns by payment method</title>
+  <desc id="desc">Of 175 orders, 44 came back. Bar lengths are proportional to the return rate.</desc>
+  <rect width="768" height="190" fill="#081932" rx="12"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="bold" fill="#66F5D2">
+    <path fill="currentColor" color="#66F5D2" d="M25 20h5v5h5v5h-5v5h-5v-5h-5v-5h5z"/>
+    <text x="49" y="33" letter-spacing="1.5">RETURN RATE</text>
+    <text text-anchor="end" x="744" y="33" fill="#BED0EC">44 RETURNS / 175 ORDERS</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#F6FAFE">
+    <text x="22" y="74">Cash on delivery</text>
+    <rect x="219" y="59" width="315.56" height="16" rx="2" fill="#FFA657"/>
+    <text x="545.56" y="74" fill="#FFA657" font-weight="700">44.4%</text>
+    <text x="744" y="74" fill="#C4D5EE" text-anchor="end" font-family="Consolas, monospace" font-size="19">24 / 54</text>
+    <text x="22" y="116">UPI</text>
+    <rect x="219" y="101" width="133.96" height="16" rx="2" fill="#52ECCB"/>
+    <text x="363.96" y="116" fill="#52ECCB" font-weight="700">18.9%</text>
+    <text x="744" y="116" fill="#C4D5EE" text-anchor="end" font-family="Consolas, monospace" font-size="19">10 / 53</text>
+    <text x="22" y="158">Card</text>
+    <rect x="219" y="143" width="104.41" height="16" rx="2" fill="#ACACFF"/>
+    <text x="334.41" y="158" fill="#ACACFF" font-weight="700">14.7%</text>
+    <text x="744" y="158" fill="#C4D5EE" text-anchor="end" font-family="Consolas, monospace" font-size="19">10 / 68</text>
+  </g>
+</svg>
