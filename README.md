@@ -15,7 +15,7 @@ In my [**Mamaearth returns analysis**](https://github.com/BlueKnox141/MamaEarth-
 
 <a href="https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/narrator/findings.json"><img src="assets/returns.svg" width="100%" alt="Return rates across 175 orders. Cash on delivery 44.4% (24 of 54), UPI 18.9% (10 of 53), card 14.7% (10 of 68)."></a>
 
-[SQL reports ↗](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/sql/reports.sql) &nbsp; · &nbsp; [Cleaning code ↗](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/analysis/clean_and_eda.py) &nbsp; · &nbsp; [Charts ↗](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/tree/main/visualizations)
+[Excel dashboard (.xlsx) ↗](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/raw/refs/heads/main/dashboard/Returns.xlsx) &nbsp; · &nbsp; [SQL reports ↗](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/sql/reports.sql) &nbsp; · &nbsp; [Cleaning code ↗](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/analysis/clean_and_eda.py) &nbsp; · &nbsp; [Charts ↗](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/tree/main/visualizations)
 
 ## How can 98.34% accuracy miss every fraud case?
 
