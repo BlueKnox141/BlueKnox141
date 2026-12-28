@@ -1,31 +1,45 @@
-# Hi, I’m Niladri Das
+![Niladri Das • Data Analytics. A ginger cat beside a retro computer overlooking Kolkata at night.](assets/night-shift.png)
 
-I’m a third-year Computer Science and Engineering student at the Academy of Technology, looking for a data analytics internship. I use SQL and Python to investigate questions about customer behaviour and check the numbers behind my conclusions.
+<p align="center">
+  Hi, I’m <strong>Niladri Das</strong>, a third-year CSE student at <strong>Academy of Technology</strong>.<br>
+  I’m looking for a <strong>data analytics internship</strong>. Here are two questions I’ve explored with SQL and Python.
+</p>
 
-## Selected work
+<p align="center">
+  <code>SQL</code> &nbsp; <code>Python</code> &nbsp; <code>pandas</code> &nbsp; <code>NumPy</code> &nbsp; <code>Matplotlib</code> &nbsp; <code>scikit-learn</code>
+</p>
 
-### [What changes when we remove duplicate orders?](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline)
+## Which orders came back most often?
 
-In a Mamaearth returns case study, I found that five duplicate orders overstated total order value by **₹2,501.90**. I also compared return rates across payment methods and checked how two unusually large orders affected the monthly trend.
+In my [**Mamaearth returns analysis**](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline), I found five duplicate orders worth **₹2,501.90**. After removing them, cash-on-delivery orders were **about three times as likely** to come back as card orders.
 
-[SQL reports](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/sql/reports.sql) · [Cleaning steps](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/analysis/clean_and_eda.py) · [Charts](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/tree/main/visualizations)
+<a href="https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/narrator/findings.json"><img src="assets/returns.svg" width="100%" alt="Return rates across 175 orders. Cash on delivery 44.4% (24 of 54), UPI 18.9% (10 of 53), card 14.7% (10 of 68)."></a>
 
-### [How can 98.34% accuracy miss every fraud case?](https://github.com/BlueKnox141/fraud_detection_project)
+[SQL reports ↗](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/sql/reports.sql) &nbsp; · &nbsp; [Cleaning code ↗](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/analysis/clean_and_eda.py) &nbsp; · &nbsp; [Charts ↗](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/tree/main/visualizations)
 
-Only **331 of 19,986** cleaned, simulated transactions were fraudulent. I compared the fraud cases caught, false alarms and manual reviews under different screening approaches.
+## How can 98.34% accuracy miss every fraud case?
 
-[Notebook with results](https://github.com/BlueKnox141/fraud_detection_project/blob/main/fraud_detection_project.ipynb)
+In my [**fraud detection project**](https://github.com/BlueKnox141/fraud_detection_project), only **331 of 19,986** simulated payments were fraudulent. Approving everything would score 98.34%. I tested a rule that could also flag payments for review or block them.
 
-### [How do you prevent duplicate student records?](https://github.com/BlueKnox141/-Student-Record-Management-System)
+<a href="https://github.com/BlueKnox141/fraud_detection_project/blob/main/fraud_detection_project.ipynb"><img src="assets/fraud.svg" width="100%" alt="Outcomes for the 83 fraudulent payments in the test set. The policy blocked 43, sent 18 for review and missed 22."></a>
 
-I built a Java and SQLite application that checks roll numbers and validates entries. All **27 tests** passed, covering validation, search, updates and other workflows.
+<details>
+<summary><strong>How many legitimate payments did the rule block?</strong></summary>
 
-[Interface screenshots](https://github.com/BlueKnox141/-Student-Record-Management-System/tree/main/screenshots/interfaces) · [Test results](https://github.com/BlueKnox141/-Student-Record-Management-System/blob/main/test-results.txt)
+Of the 106 payments the rule blocked, **63 were legitimate**. Another **450 of the 4,997 test payments** went to manual review. I’d check whether a different threshold could reduce those false alarms without letting more fraud through.
 
-## Tools I use
+</details>
 
-- **Analysis** — SQL, SQLite, Python, pandas and NumPy
-- **Visualisation and modelling** — Matplotlib, Seaborn and scikit-learn
-- **Development** — Java, Git and Jupyter notebooks
+[Open the notebook with results ↗](https://github.com/BlueKnox141/fraud_detection_project/blob/main/fraud_detection_project.ipynb)
 
-Away from the keyboard, I write stories and enjoy gaming.
+## Other things I’ve built
+
+- [**Student record manager**](https://github.com/BlueKnox141/-Student-Record-Management-System) — A Java and SQLite app that catches duplicate roll numbers even when spacing or capitalisation changes. [All 27 checks passed.](https://github.com/BlueKnox141/-Student-Record-Management-System/blob/main/test-results.txt)
+- [**Mini compiler**](https://github.com/BlueKnox141/Compiler-Design) — A Python project that turns regular expressions into a scanner and translates source code into intermediate instructions.
+
+---
+
+<p align="center">
+  🎮 &nbsp; When I’m away from the editor, I’m usually playing a game or writing a story.<br>
+  <a href="https://github.com/BlueKnox141?tab=repositories"><strong>Browse all my repositories ↗</strong></a>
+</p>
