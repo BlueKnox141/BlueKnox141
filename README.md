@@ -1,60 +1,31 @@
-<div align="center">
-  
-  # Hi there, I'm Niladri das 👋
+# Hi, I’m Niladri Das
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=2798F2&center=true&vCenter=true&width=500&lines=Software+Developer;Tech+Enthusiast;Always+Learning+&+Building" alt="Typing SVG" />
-  </a>
+I’m a third-year Computer Science and Engineering student at the Academy of Technology, looking for a data analytics internship. I use SQL and Python to investigate questions about customer behaviour and check the numbers behind my conclusions.
 
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" alt="Waving hand GIF">
-  
-  <p align="center">
-    <b>Passionate about coding, problem-solving, and utilizing cutting-edge AI tools to build efficient solutions.</b>
-  </p>
+## Selected work
 
-</div>
+### [What changes when we remove duplicate orders?](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline)
 
----
+In a Mamaearth returns case study, I found that five duplicate orders overstated total order value by **₹2,501.90**. I also compared return rates across payment methods and checked how two unusually large orders affected the monthly trend.
 
-### 🚀 About Me
+[SQL reports](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/sql/reports.sql) · [Cleaning steps](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/blob/main/analysis/clean_and_eda.py) · [Charts](https://github.com/BlueKnox141/MamaEarth-Returns-and-Growth-Intelligence-Pipeline/tree/main/visualizations)
 
-* 🔭 I’m currently working on **exciting new projects**
-* 🌱 I’m currently learning **advanced software development techniques**
-* 💡 I enjoy using advanced AI tools to supercharge my workflow
-* 📫 How to reach me: **[Insert your email/LinkedIn here]**
+### [How can 98.34% accuracy miss every fraud case?](https://github.com/BlueKnox141/fraud_detection_project)
 
----
+Only **331 of 19,986** cleaned, simulated transactions were fraudulent. I compared the fraud cases caught, false alarms and manual reviews under different screening approaches.
 
-### 💻 Tech Stack & AI Tools
+[Notebook with results](https://github.com/BlueKnox141/fraud_detection_project/blob/main/fraud_detection_project.ipynb)
 
-<div align="center">
-  
-  <!-- Development Environments & Languages -->
-  <img src="https://cdn.simpleicons.org/visualstudiocode/0078D4" width="50" height="50" alt="VS Code" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cplusplus/00599C" width="50" height="50" alt="Dev C++" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jupyter/F37626" width="50" height="50" alt="Jupyter Notebook" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/F05032" width="50" height="50" alt="Git" />
-  
-  <br><br>
-  
-  <!-- AI Assistants -->
-  <img src="https://cdn.simpleicons.org/cursor/111111" width="50" height="50" alt="Cursor" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/openai/412991" width="50" height="50" alt="ChatGPT" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="50" height="50" alt="Gemini" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/anthropic/D97757" width="50" height="50" alt="Claude" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/perplexity/26B9CE" width="50" height="50" alt="Perplexity" />
+### [How do you prevent duplicate student records?](https://github.com/BlueKnox141/-Student-Record-Management-System)
 
-</div>
+I built a Java and SQLite application that checks roll numbers and validates entries. All **27 tests** passed, covering validation, search, updates and other workflows.
 
----
+[Interface screenshots](https://github.com/BlueKnox141/-Student-Record-Management-System/tree/main/screenshots/interfaces) · [Test results](https://github.com/BlueKnox141/-Student-Record-Management-System/blob/main/test-results.txt)
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer animation" />
-</div>
+## Tools I use
+
+- **Analysis** — SQL, SQLite, Python, pandas and NumPy
+- **Visualisation and modelling** — Matplotlib, Seaborn and scikit-learn
+- **Development** — Java, Git and Jupyter notebooks
+
+Away from the keyboard, I write stories and enjoy gaming.
